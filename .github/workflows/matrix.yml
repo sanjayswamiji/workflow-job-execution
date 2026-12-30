@@ -13,7 +13,7 @@ jobs:
         operating-system: [ubuntu-latest, windows-latest]
         exclude:
           - node-version: [12,13]
-            operating-system: [windows-latest]
+            operating-system: [ubuntu-latest, windows-latest]
         include:
           - node-version: [16]
             operating-system: [ubuntu-latest]
