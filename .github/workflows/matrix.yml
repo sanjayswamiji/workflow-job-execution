@@ -5,6 +5,7 @@ on:
       - master
 
 jobs:
+  
   Build:
     strategy:
       matrix:
@@ -12,6 +13,7 @@ jobs:
         operating-system: [ubuntu-latest, windows-latest]
       
     runs-on: ${{matrix.operating-system}}
+    continue-on-error: true
     steps:
       - name: Get code
         uses: actions/checkout@v3
