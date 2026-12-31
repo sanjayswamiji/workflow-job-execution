@@ -64,8 +64,5 @@ jobs:
           name: dist-files
           path: dist
   deploy:
-    runs-on: ubuntu-latest
     needs: build
-    steps:
-      - name: Making-use-module
-        uses: ./.github\workflows/reusable.yml
+    uses: ./.github\workflows/reusable.yml
