@@ -5,6 +5,6 @@ jobs:
   message-job:
     runs-on: ubuntu-latest
     steps:
-      - name: Show test message-job
+      - name: Show-test-message-job
         run: echo "deploy the container"
 

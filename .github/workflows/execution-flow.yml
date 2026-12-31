@@ -65,4 +65,5 @@ jobs:
           path: dist
   deploy:
     needs: build
+    name: Using-reusable-Module
     uses: ./.github/workflows/reusable.yml
