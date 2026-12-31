@@ -2,7 +2,7 @@ name: Using reusable workflow test Pipeline
 on:
   push:
     branches:
-      - master
+      - main
 jobs:
   lint:
     runs-on: ubuntu-latest
